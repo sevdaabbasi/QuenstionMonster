@@ -7,15 +7,39 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		6D1E9E412C51874B00C10AFC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6D1E9E402C51874B00C10AFC /* LaunchScreen.storyboard */; };
+		6D1E9E432C5187EB00C10AFC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6D1E9E422C5187EB00C10AFC /* Main.storyboard */; };
+		6D3ACDF72BF38D9800AD6146 /* CustomButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D3ACDF62BF38D9800AD6146 /* CustomButton.swift */; };
+		6D5EC5B52BF395BB008B1F45 /* UIColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D5EC5B42BF395BB008B1F45 /* UIColor.swift */; };
+		6D61AD1C2BD410C50001D1E4 /* HomePageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D61AD1B2BD410C50001D1E4 /* HomePageViewController.swift */; };
+		6D61AD1E2BD44FDE0001D1E4 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 6D61AD1D2BD44FDE0001D1E4 /* GoogleService-Info.plist */; };
+		6D61AD202BD4635B0001D1E4 /* QuestionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D61AD1F2BD4635B0001D1E4 /* QuestionViewController.swift */; };
+		6D61AD222BD463A10001D1E4 /* NotesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D61AD212BD463A10001D1E4 /* NotesViewController.swift */; };
+		6D61AD242BD463C40001D1E4 /* MaterialsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D61AD232BD463C40001D1E4 /* MaterialsViewController.swift */; };
+		6D61AD282BD473FB0001D1E4 /* SignInViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D61AD272BD473FB0001D1E4 /* SignInViewController.swift */; };
+		6D61AD2C2BD4743F0001D1E4 /* SignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D61AD2B2BD4743F0001D1E4 /* SignUpViewController.swift */; };
+		6D63E0F22C04F11B00F4ED20 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 6D63E0F12C04F11B00F4ED20 /* SDWebImage */; };
+		6D63E0F42C04F11B00F4ED20 /* SDWebImageMapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6D63E0F32C04F11B00F4ED20 /* SDWebImageMapKit */; };
+		6D9547E22C10A9B800341096 /* MessageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D9547E12C10A9B800341096 /* MessageViewController.swift */; };
+		6D9A64262C0F37E80028B0F0 /* SaveTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D9A64252C0F37E80028B0F0 /* SaveTableViewCell.swift */; };
+		6DBA439E2C108AB50075497E /* AddNoteViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBA439D2C108AB50075497E /* AddNoteViewController.swift */; };
+		6DBA43A02C108E3D0075497E /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBA439F2C108E3D0075497E /* Note.swift */; };
+		6DBA43A22C1095E40075497E /* Material.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBA43A12C1095E30075497E /* Material.swift */; };
+		6DBA43A42C109A570075497E /* MaterialCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBA43A32C109A570075497E /* MaterialCollectionViewCell.swift */; };
 		6DBC88F42BBACCFF00B0E2C6 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBC88F32BBACCFF00B0E2C6 /* AppDelegate.swift */; };
 		6DBC88F62BBACCFF00B0E2C6 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBC88F52BBACCFF00B0E2C6 /* SceneDelegate.swift */; };
 		6DBC88F82BBACCFF00B0E2C6 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBC88F72BBACCFF00B0E2C6 /* ViewController.swift */; };
-		6DBC88FB2BBACCFF00B0E2C6 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 6DBC88FA2BBACCFF00B0E2C6 /* Base */; };
 		6DBC88FD2BBACD0000B0E2C6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6DBC88FC2BBACD0000B0E2C6 /* Assets.xcassets */; };
-		6DBC89002BBACD0000B0E2C6 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 6DBC88FF2BBACD0000B0E2C6 /* Base */; };
 		6DBC890B2BBACD0000B0E2C6 /* QuenstionMonsterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBC890A2BBACD0000B0E2C6 /* QuenstionMonsterTests.swift */; };
 		6DBC89152BBACD0000B0E2C6 /* QuenstionMonsterUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBC89142BBACD0000B0E2C6 /* QuenstionMonsterUITests.swift */; };
 		6DBC89172BBACD0000B0E2C6 /* QuenstionMonsterUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBC89162BBACD0000B0E2C6 /* QuenstionMonsterUITestsLaunchTests.swift */; };
+		6DBC89252BBAD51700B0E2C6 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 6DBC89242BBAD51700B0E2C6 /* FirebaseAnalytics */; };
+		6DBC89272BBAD51700B0E2C6 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 6DBC89262BBAD51700B0E2C6 /* FirebaseAuth */; };
+		6DBC89292BBAD51700B0E2C6 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 6DBC89282BBAD51700B0E2C6 /* FirebaseFirestore */; };
+		6DBC892B2BBAD51700B0E2C6 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 6DBC892A2BBAD51700B0E2C6 /* FirebaseStorage */; };
+		6DC755742BF283BA000B510E /* TableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DC755732BF283BA000B510E /* TableViewCell.swift */; };
+		6DD9CCC42C064FAC00A00954 /* SavedViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DD9CCC32C064FAC00A00954 /* SavedViewController.swift */; };
+		6DE9FC702BF01866003E3CAE /* AddQuestionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DE9FC6F2BF01866003E3CAE /* AddQuestionViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,19 +60,37 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		6D1E9E402C51874B00C10AFC /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		6D1E9E422C5187EB00C10AFC /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		6D3ACDF62BF38D9800AD6146 /* CustomButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomButton.swift; sourceTree = "<group>"; };
+		6D5EC5B42BF395BB008B1F45 /* UIColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIColor.swift; sourceTree = "<group>"; };
+		6D61AD1B2BD410C50001D1E4 /* HomePageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePageViewController.swift; sourceTree = "<group>"; };
+		6D61AD1D2BD44FDE0001D1E4 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		6D61AD1F2BD4635B0001D1E4 /* QuestionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionViewController.swift; sourceTree = "<group>"; };
+		6D61AD212BD463A10001D1E4 /* NotesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesViewController.swift; sourceTree = "<group>"; };
+		6D61AD232BD463C40001D1E4 /* MaterialsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialsViewController.swift; sourceTree = "<group>"; };
+		6D61AD272BD473FB0001D1E4 /* SignInViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInViewController.swift; sourceTree = "<group>"; };
+		6D61AD2B2BD4743F0001D1E4 /* SignUpViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpViewController.swift; sourceTree = "<group>"; };
+		6D9547E12C10A9B800341096 /* MessageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageViewController.swift; sourceTree = "<group>"; };
+		6D9A64252C0F37E80028B0F0 /* SaveTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveTableViewCell.swift; sourceTree = "<group>"; };
+		6DBA439D2C108AB50075497E /* AddNoteViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNoteViewController.swift; sourceTree = "<group>"; };
+		6DBA439F2C108E3D0075497E /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		6DBA43A12C1095E30075497E /* Material.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Material.swift; sourceTree = "<group>"; };
+		6DBA43A32C109A570075497E /* MaterialCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialCollectionViewCell.swift; sourceTree = "<group>"; };
 		6DBC88F02BBACCFF00B0E2C6 /* QuenstionMonster.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuenstionMonster.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		6DBC88F32BBACCFF00B0E2C6 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		6DBC88F52BBACCFF00B0E2C6 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		6DBC88F72BBACCFF00B0E2C6 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		6DBC88FA2BBACCFF00B0E2C6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		6DBC88FC2BBACD0000B0E2C6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		6DBC88FF2BBACD0000B0E2C6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		6DBC89012BBACD0000B0E2C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		6DBC89062BBACD0000B0E2C6 /* QuenstionMonsterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = QuenstionMonsterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		6DBC890A2BBACD0000B0E2C6 /* QuenstionMonsterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuenstionMonsterTests.swift; sourceTree = "<group>"; };
 		6DBC89102BBACD0000B0E2C6 /* QuenstionMonsterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = QuenstionMonsterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		6DBC89142BBACD0000B0E2C6 /* QuenstionMonsterUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuenstionMonsterUITests.swift; sourceTree = "<group>"; };
 		6DBC89162BBACD0000B0E2C6 /* QuenstionMonsterUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuenstionMonsterUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		6DC755732BF283BA000B510E /* TableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableViewCell.swift; sourceTree = "<group>"; };
+		6DD9CCC32C064FAC00A00954 /* SavedViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedViewController.swift; sourceTree = "<group>"; };
+		6DE9FC6F2BF01866003E3CAE /* AddQuestionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddQuestionViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,6 +98,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6DBC89252BBAD51700B0E2C6 /* FirebaseAnalytics in Frameworks */,
+				6DBC892B2BBAD51700B0E2C6 /* FirebaseStorage in Frameworks */,
+				6DBC89272BBAD51700B0E2C6 /* FirebaseAuth in Frameworks */,
+				6DBC89292BBAD51700B0E2C6 /* FirebaseFirestore in Frameworks */,
+				6D63E0F42C04F11B00F4ED20 /* SDWebImageMapKit in Frameworks */,
+				6D63E0F22C04F11B00F4ED20 /* SDWebImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -101,11 +149,29 @@
 			children = (
 				6DBC88F32BBACCFF00B0E2C6 /* AppDelegate.swift */,
 				6DBC88F52BBACCFF00B0E2C6 /* SceneDelegate.swift */,
+				6D61AD1B2BD410C50001D1E4 /* HomePageViewController.swift */,
+				6D61AD272BD473FB0001D1E4 /* SignInViewController.swift */,
+				6D61AD2B2BD4743F0001D1E4 /* SignUpViewController.swift */,
+				6DE9FC6F2BF01866003E3CAE /* AddQuestionViewController.swift */,
+				6D61AD1F2BD4635B0001D1E4 /* QuestionViewController.swift */,
+				6D61AD232BD463C40001D1E4 /* MaterialsViewController.swift */,
+				6DD9CCC32C064FAC00A00954 /* SavedViewController.swift */,
+				6D61AD212BD463A10001D1E4 /* NotesViewController.swift */,
 				6DBC88F72BBACCFF00B0E2C6 /* ViewController.swift */,
-				6DBC88F92BBACCFF00B0E2C6 /* Main.storyboard */,
+				6D9547E12C10A9B800341096 /* MessageViewController.swift */,
+				6DC755732BF283BA000B510E /* TableViewCell.swift */,
+				6D9A64252C0F37E80028B0F0 /* SaveTableViewCell.swift */,
+				6D3ACDF62BF38D9800AD6146 /* CustomButton.swift */,
+				6DBA439D2C108AB50075497E /* AddNoteViewController.swift */,
+				6DBA43A32C109A570075497E /* MaterialCollectionViewCell.swift */,
+				6DBA43A12C1095E30075497E /* Material.swift */,
+				6DBA439F2C108E3D0075497E /* Note.swift */,
+				6D1E9E422C5187EB00C10AFC /* Main.storyboard */,
 				6DBC88FC2BBACD0000B0E2C6 /* Assets.xcassets */,
-				6DBC88FE2BBACD0000B0E2C6 /* LaunchScreen.storyboard */,
+				6D5EC5B42BF395BB008B1F45 /* UIColor.swift */,
+				6D1E9E402C51874B00C10AFC /* LaunchScreen.storyboard */,
 				6DBC89012BBACD0000B0E2C6 /* Info.plist */,
+				6D61AD1D2BD44FDE0001D1E4 /* GoogleService-Info.plist */,
 			);
 			path = QuenstionMonster;
 			sourceTree = "<group>";
@@ -143,6 +209,14 @@
 			dependencies = (
 			);
 			name = QuenstionMonster;
+			packageProductDependencies = (
+				6DBC89242BBAD51700B0E2C6 /* FirebaseAnalytics */,
+				6DBC89262BBAD51700B0E2C6 /* FirebaseAuth */,
+				6DBC89282BBAD51700B0E2C6 /* FirebaseFirestore */,
+				6DBC892A2BBAD51700B0E2C6 /* FirebaseStorage */,
+				6D63E0F12C04F11B00F4ED20 /* SDWebImage */,
+				6D63E0F32C04F11B00F4ED20 /* SDWebImageMapKit */,
+			);
 			productName = QuenstionMonster;
 			productReference = 6DBC88F02BBACCFF00B0E2C6 /* QuenstionMonster.app */;
 			productType = "com.apple.product-type.application";
@@ -215,6 +289,10 @@
 				Base,
 			);
 			mainGroup = 6DBC88E72BBACCFF00B0E2C6;
+			packageReferences = (
+				6DBC89232BBAD51700B0E2C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				6D63E0F02C04F11B00F4ED20 /* XCRemoteSwiftPackageReference "SDWebImage" */,
+			);
 			productRefGroup = 6DBC88F12BBACCFF00B0E2C6 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -232,8 +310,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				6DBC88FD2BBACD0000B0E2C6 /* Assets.xcassets in Resources */,
-				6DBC89002BBACD0000B0E2C6 /* Base in Resources */,
-				6DBC88FB2BBACCFF00B0E2C6 /* Base in Resources */,
+				6D1E9E432C5187EB00C10AFC /* Main.storyboard in Resources */,
+				6D61AD1E2BD44FDE0001D1E4 /* GoogleService-Info.plist in Resources */,
+				6D1E9E412C51874B00C10AFC /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -258,7 +337,24 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6DC755742BF283BA000B510E /* TableViewCell.swift in Sources */,
+				6D61AD1C2BD410C50001D1E4 /* HomePageViewController.swift in Sources */,
+				6D61AD202BD4635B0001D1E4 /* QuestionViewController.swift in Sources */,
+				6DD9CCC42C064FAC00A00954 /* SavedViewController.swift in Sources */,
+				6DBA43A02C108E3D0075497E /* Note.swift in Sources */,
+				6DBA439E2C108AB50075497E /* AddNoteViewController.swift in Sources */,
+				6D9A64262C0F37E80028B0F0 /* SaveTableViewCell.swift in Sources */,
+				6DE9FC702BF01866003E3CAE /* AddQuestionViewController.swift in Sources */,
+				6D5EC5B52BF395BB008B1F45 /* UIColor.swift in Sources */,
+				6D3ACDF72BF38D9800AD6146 /* CustomButton.swift in Sources */,
+				6DBA43A22C1095E40075497E /* Material.swift in Sources */,
+				6DBA43A42C109A570075497E /* MaterialCollectionViewCell.swift in Sources */,
+				6D61AD222BD463A10001D1E4 /* NotesViewController.swift in Sources */,
+				6D61AD242BD463C40001D1E4 /* MaterialsViewController.swift in Sources */,
+				6D9547E22C10A9B800341096 /* MessageViewController.swift in Sources */,
+				6D61AD2C2BD4743F0001D1E4 /* SignUpViewController.swift in Sources */,
 				6DBC88F82BBACCFF00B0E2C6 /* ViewController.swift in Sources */,
+				6D61AD282BD473FB0001D1E4 /* SignInViewController.swift in Sources */,
 				6DBC88F42BBACCFF00B0E2C6 /* AppDelegate.swift in Sources */,
 				6DBC88F62BBACCFF00B0E2C6 /* SceneDelegate.swift in Sources */,
 			);
@@ -295,25 +391,6 @@
 			targetProxy = 6DBC89112BBACD0000B0E2C6 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
-
-/* Begin PBXVariantGroup section */
-		6DBC88F92BBACCFF00B0E2C6 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				6DBC88FA2BBACCFF00B0E2C6 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
-		6DBC88FE2BBACD0000B0E2C6 /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				6DBC88FF2BBACD0000B0E2C6 /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		6DBC89182BBACD0000B0E2C6 /* Debug */ = {
@@ -445,6 +522,7 @@
 				DEVELOPMENT_TEAM = Q6L5C5XTZ2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = QuenstionMonster/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "To Choose a Photo";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -473,6 +551,7 @@
 				DEVELOPMENT_TEAM = Q6L5C5XTZ2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = QuenstionMonster/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "To Choose a Photo";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -607,6 +686,58 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6D63E0F02C04F11B00F4ED20 /* XCRemoteSwiftPackageReference "SDWebImage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImage.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.19.2;
+			};
+		};
+		6DBC89232BBAD51700B0E2C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.23.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6D63E0F12C04F11B00F4ED20 /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6D63E0F02C04F11B00F4ED20 /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImage;
+		};
+		6D63E0F32C04F11B00F4ED20 /* SDWebImageMapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6D63E0F02C04F11B00F4ED20 /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImageMapKit;
+		};
+		6DBC89242BBAD51700B0E2C6 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DBC89232BBAD51700B0E2C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		6DBC89262BBAD51700B0E2C6 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DBC89232BBAD51700B0E2C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		6DBC89282BBAD51700B0E2C6 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DBC89232BBAD51700B0E2C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		6DBC892A2BBAD51700B0E2C6 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DBC89232BBAD51700B0E2C6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 6DBC88E82BBACCFF00B0E2C6 /* Project object */;
 }
